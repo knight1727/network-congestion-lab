@@ -1,0 +1,15 @@
+{
+  "name": "network-congestion-lab",
+  "version": "1.0.0",
+  "description": "Packet-level simulator for congestion control and queues",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "experiments": "node scripts/experiments.js"
+  }
+}
